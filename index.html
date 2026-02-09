@@ -5,68 +5,68 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>ET Rekommendationer</title>
 
-<!-- Stalinist One Font -->
 <link href="https://fonts.googleapis.com/css2?family=Stalinist+One&display=swap" rel="stylesheet">
 
 <style>
+* {
+    box-sizing: border-box;
+}
+
 body {
     margin: 0;
-    height: 100vh;
+    min-height: 100vh;
     background: #0d0d0d;
     display: flex;
     flex-direction: column;
     justify-content: center;
     align-items: center;
     font-family: Arial, sans-serif;
+    padding: 20px;
 }
 
+/* Main Title */
 h1 {
     font-family: 'Stalinist One', cursive;
     color: white;
-    font-size: 60px;
-    letter-spacing: 5px;
-    text-shadow:
-        0 0 5px #fff,
-        0 0 10px #fff,
-        0 0 20px #fff,
-        0 0 40px #fff;
-    margin-bottom: 10px;
+    font-size: clamp(28px, 6vw, 50px); /* Responsive size */
+    text-align: center;
+    margin-bottom: 40px;
 }
 
-h2 {
-    color: white;
-    font-size: 24px;
-    margin-bottom: 25px;
-    opacity: 0.8;
-}
-
+/* Form */
 form {
+    width: 100%;
+    max-width: 400px;
     display: flex;
-    gap: 10px;
+    flex-direction: column;
+    gap: 15px;
 }
 
+/* Input */
 input {
     padding: 15px;
-    width: 300px;
+    width: 100%;
     border: none;
     border-radius: 8px;
-    font-size: 16px;
+    font-size: 16px; /* Prevents iPhone zoom */
     outline: none;
 }
 
+/* Button */
 button {
-    padding: 15px 20px;
+    padding: 15px;
     border: none;
     border-radius: 8px;
     background: white;
-    color: black; /* Black text */
-    cursor: pointer;
+    color: black;
+    font-size: 16px;
     font-weight: bold;
-    transition: 0.3s;
+    cursor: pointer;
+    transition: 0.2s;
 }
 
 button:hover {
-    opacity: 0.8;
+    opacity: 0.85;
 }
 </style>
 </head>
