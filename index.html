@@ -24,12 +24,15 @@ body {
     padding: 20px;
 }
 
-/* Main Title */
+/* Title */
 h1 {
     font-family: 'Stalinist One', cursive;
     color: white;
-    font-size: clamp(28px, 6vw, 50px); /* Responsive size */
+    font-size: clamp(24px, 7vw, 42px);
     text-align: center;
+    line-height: 1.2;
+    word-break: break-word;
+    max-width: 100%;
     margin-bottom: 40px;
 }
 
@@ -42,17 +45,15 @@ form {
     gap: 15px;
 }
 
-/* Input */
 input {
     padding: 15px;
     width: 100%;
     border: none;
     border-radius: 8px;
-    font-size: 16px; /* Prevents iPhone zoom */
+    font-size: 16px;
     outline: none;
 }
 
-/* Button */
 button {
     padding: 15px;
     border: none;
@@ -62,18 +63,20 @@ button {
     font-size: 16px;
     font-weight: bold;
     cursor: pointer;
-    transition: 0.2s;
 }
 
-button:hover {
-    opacity: 0.85;
+button:active {
+    opacity: 0.8;
 }
 </style>
 </head>
 
 <body>
 
-<h1>ET Rekommendationer</h1>
+<h1>
+ET<br>
+Rekommendationer
+</h1>
 
 <form action="https://formspree.io/f/mgolvrnv" method="POST">
     <input type="text" name="recommendation" placeholder="Skicka en rekommendation..." required>
